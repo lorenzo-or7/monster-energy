@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="pt-BR" class="is-loading">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Monster Energy, cinco sabores | Conceito OR7 DEV</title>
+  <meta name="description" content="Conceito independente de experiência 3D para cinco latas Monster Energy: Original Green, Ultra White, Ultra Violet, Ultra Strawberry Dreams e Juice Mango Loco. Sem vínculo oficial com a marca.">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#080c07">
+  <meta name="color-scheme" content="dark light">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:title" content="Monster Energy, cinco sabores | Conceito OR7 DEV">
+  <meta property="og:description" content="Slider 3D conceitual com cinco latas Monster Energy. Projeto independente, sem vínculo oficial com a marca.">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/pirata-one-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/big-shoulders-display-latin-var.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/barlow-condensed-latin-600.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/barlow-latin-500.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/main.css">
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "./vendor/three/build/three.module.min.js",
+        "three/addons/": "./vendor/three/examples/jsm/"
+      }
+    }
+  </script>
+  <link rel="modulepreload" href="js/main.js">
+  <script defer src="vendor/gsap/gsap.min.js"></script>
+  <script type="module" src="js/main.js"></script>
+</head>
+<body>
+  <h1 class="sr-only">Monster Energy em cinco sabores, conceito independente da OR7 DEV</h1>
+
+  <main class="stage" id="stage" aria-roledescription="carrossel" aria-label="Sabores Monster Energy"></main>
+  <canvas class="gl" id="gl" aria-hidden="true"></canvas>
+  <div class="stage-front" id="stageFront" aria-hidden="true"></div>
+  <div class="grain" aria-hidden="true"></div>
+
+  <div class="ui" id="ui">
+    <header class="top">
+      <p class="brand ink rise" id="brand"><span>Monster</span> <span>Energy</span></p>
+
+      <nav class="tabs rise" id="tabs" aria-label="Sabores">
+        <div class="tabs-track" id="tabsTrack">
+          <span class="tabs-line ink" id="tabsLine" aria-hidden="true"></span>
+        </div>
+      </nav>
+
+      <div class="meta rise" id="meta">
+        <p class="count ink" id="count" aria-hidden="true"><span class="count-now"><span id="countNow">01</span></span><span class="count-total">/<span id="countTotal">05</span></span></p>
+        <span class="progress ink" aria-hidden="true"><span class="progress-bar" id="progressBar"></span></span>
+        <button class="auto ink" id="auto" type="button" aria-pressed="false" aria-label="Pausar troca automática">
+          <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+            <path class="auto-pause" d="M9 7v10M15 7v10"/>
+            <path class="auto-play" d="M9 6.5 17.5 12 9 17.5z"/>
+          </svg>
+        </button>
+      </div>
+    </header>
+
+    <a class="cta ink rise" id="cta" href="https://www.monsterenergy.com/pt-br/" target="_blank" rel="noopener noreferrer">
+      <span class="cta-frame" aria-hidden="true"></span>
+      <span class="cta-label" id="ctaLabel"><span class="cta-full" id="ctaFull">Conhecer o sabor</span><span class="cta-short">Conhecer o sabor</span></span>
+      <svg class="cta-icon" viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M3 9 9 3M4 3h5v5"/></svg>
+      <span class="sr-only"> no site oficial (abre em nova aba)</span>
+    </a>
+
+    <button class="arrow arrow-prev ink rise" id="prev" type="button" aria-label="Sabor anterior">
+      <svg viewBox="0 0 44 16" aria-hidden="true" focusable="false"><path class="arrow-shaft" d="M42 8H2"/><path d="M9 1 2 8l7 7"/></svg>
+      <span class="arrow-name" id="prevName" aria-hidden="true"></span>
+    </button>
+    <button class="arrow arrow-next ink rise" id="next" type="button" aria-label="Próximo sabor">
+      <span class="arrow-name" id="nextName" aria-hidden="true"></span>
+      <svg viewBox="0 0 44 16" aria-hidden="true" focusable="false"><path class="arrow-shaft" d="M2 8h40"/><path d="m35 1 7 7-7 7"/></svg>
+    </button>
+
+    <p class="signature ink rise" id="signature"><span class="signature-mark">OR7 DEV</span><span class="signature-full"></span><span class="signature-short"></span></p>
+
+    <div class="loader" aria-hidden="true"><span class="loader-bar" id="loaderBar"></span></div>
+  </div>
+
+  <p class="sr-only" id="live" aria-live="polite"></p>
+
+  <noscript>
+    <p class="noscript">Esta experiência precisa de JavaScript. Os cinco sabores apresentados são Monster Energy Original Green, Ultra White, Ultra Violet, Ultra Strawberry Dreams e Juice Mango Loco.</p>
+  </noscript>
+</body>
+</html>

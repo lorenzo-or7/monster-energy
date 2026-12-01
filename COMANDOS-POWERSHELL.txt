@@ -1,0 +1,12 @@
+# 1. Criar primeiro https://github.com/new
+# Repository name: monster-energy | Public | sem README inicial
+# 2. Abrir PowerShell nesta pasta e executar:
+git init
+git branch -M main
+git add .
+git commit -m "Initial commit: Monster Energy 3D concept"
+git remote add origin https://github.com/lorenzo-or7/monster-energy.git
+git push -u origin main
+
+# 3. GitHub: Settings > Pages > Source: GitHub Actions
+# 4. URL esperada: https://lorenzo-or7.github.io/monster-energy/
